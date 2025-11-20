@@ -386,6 +386,7 @@ DEPENDENCIES
   capybara (= 3.40.0)
   cssbundling-rails (= 1.4.3)
   debug (= 1.11.0)
+  dotenv
   faker (= 3.5.2)
   guard (= 2.19.1)
   guard-minitest (= 2.4.6)
@@ -414,4 +415,4 @@ RUBY VERSION
    ruby 3.4.3p32
 
 BUNDLED WITH
-   2.6.7
+   2.7.2

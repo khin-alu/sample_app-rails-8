@@ -24,6 +24,8 @@ gem "thruster", "0.1.15", require: false
 group :development, :test do
   gem "sqlite3", "2.7.2"
   gem "debug", "1.11.0", platforms: %i[ mri windows ], require: "debug/prelude"
+  gem "dotenv"
+  gem "pg", "1.5.9"
 end
 
 group :development do
